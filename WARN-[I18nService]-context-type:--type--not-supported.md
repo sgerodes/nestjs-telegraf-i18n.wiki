@@ -41,21 +41,26 @@ If you need to suppress warnings for other context types, instantiate the patche
 ```
 import { I18nContextGetterPatcher } from 'nestjs-telegraf-i18n';
 
-providers: [
-    {
-        provide: I18nContextGetterPatcher,
-        useFactory: () => new I18nContextGetterPatcher('necord'),
-    },
-],
+...
+
+    providers: [
+        {
+            provide: I18nContextGetterPatcher,
+            useFactory: () => new I18nContextGetterPatcher('necord'),
+        },
+    ],
 ```
+
 You can also apply the patch to multiple context types at once:
 ```
 import { I18nContextGetterPatcher } from 'nestjs-telegraf-i18n';
 
-providers: [
-    {
-        provide: I18nContextGetterPatcher,
-        useFactory: () => new I18nContextGetterPatcher(['necord', 'hasura_event']), 
-    },
-],
+... 
+
+    providers: [
+        {
+            provide: I18nContextGetterPatcher,
+            useFactory: () => new I18nContextGetterPatcher(['necord', 'hasura_event']), 
+        },
+    ],
 ```
