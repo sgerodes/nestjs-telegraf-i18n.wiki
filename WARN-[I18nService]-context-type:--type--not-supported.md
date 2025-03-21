@@ -15,12 +15,12 @@ With this library you can suppress that warning without changing any other funct
 If you use the TelegrafI18nModule for telegraf you are good to go, no more changes needed. The context type "telegraf" will not cause any warnings.
 
 ```
+import { TelegrafI18nModule } from 'nestjs-telegraf-i18n';
+
 ...
-  imports: [
-    TelegrafI18nModule,
-    ...
-  ]
-...
+
+  imports: [ TelegrafI18nModule ]
+
 ```
 
 If you dont want to use the TelegrafI18nModule but want to suppress the warning use the patcher. 
