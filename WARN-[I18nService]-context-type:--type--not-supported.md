@@ -30,9 +30,7 @@ import { TelegrafI18nContextGetterPatcher } from 'nestjs-telegraf-i18n';
 
 ...
 
-  providers: [
-    TelegrafI18nContextGetterPatcher
-  ]
+  providers: [ TelegrafI18nContextGetterPatcher ]
 ```
 
 ## Other context types. necord, hasura_event, etc.
