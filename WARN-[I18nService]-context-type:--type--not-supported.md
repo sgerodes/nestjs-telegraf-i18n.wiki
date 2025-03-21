@@ -20,7 +20,6 @@ import { TelegrafI18nModule } from 'nestjs-telegraf-i18n';
 ...
 
   imports: [ TelegrafI18nModule ]
-
 ```
 
 If you dont want to use the TelegrafI18nModule but want to suppress the warning use the patcher. 
