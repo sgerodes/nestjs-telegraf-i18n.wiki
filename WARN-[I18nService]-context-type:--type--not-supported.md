@@ -3,9 +3,9 @@
 You can use this library to fix a common problem with [nestjs-i18n](https://github.com/toonvanstrijp/nestjs-i18n) `WARN [I18nService] context type: <X> not supported`
 
 There are multiple context types in other libraries that cause this error:
-telegraf: https://github.com/sgerodes/nestjs-telegraf-i18n/issues/2
-necord: https://github.com/toonvanstrijp/nestjs-i18n/issues/619
-hasura_event: https://github.com/toonvanstrijp/nestjs-i18n/issues/479
+[telegraf](https://github.com/sgerodes/nestjs-telegraf-i18n/issues/2)
+[necord]( https://github.com/toonvanstrijp/nestjs-i18n/issues/619)
+[hasura_event](https://github.com/toonvanstrijp/nestjs-i18n/issues/479)
 etc.
 
 With this library you can suppress that warning without changing any other functionality. The patch can be applied to any context type.
